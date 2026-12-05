@@ -66,9 +66,3 @@ An end-to-end generative AI pipeline developed as a B.Tech Computer Science & En
      ```bash
      python consistency_code.py
      ```
-
-## 👥 Project Credits
-
-- **Author:** Chintada Yashwanth (`@Yash-530`) — Batch 6A, Department of CSE, MVGR College of Engineering (Autonomous), Vizianagaram (2024–2025)
-- **Team Members:** Botta Harshitha, Benhur Babu Limma, Chinni Hemanth Kumar
-- **Supervisor:** Mrs. K. Vindhya Rani, Assistant Professor, Dept. of CSE
