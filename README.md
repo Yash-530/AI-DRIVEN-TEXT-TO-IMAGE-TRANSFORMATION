@@ -42,11 +42,7 @@ An end-to-end generative AI pipeline developed as a B.Tech Computer Science & En
 ├── train.sh                    # Shell script for launching training runs
 └── examples/                   # Reference portraits, masks, and sample outputs
 
----
-
----
-
----
+```
 
 ## ⚙️ Quick Setup & Usage
 
@@ -56,7 +52,7 @@ An end-to-end generative AI pipeline developed as a B.Tech Computer Science & En
    git clone [https://github.com/Yash-530/AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION.git](https://github.com/Yash-530/AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION.git)
    cd AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION
    ```
-
+   
 2. **Install dependencies** *(CUDA-enabled GPU recommended)*
 
    ```bash
@@ -70,8 +66,6 @@ An end-to-end generative AI pipeline developed as a B.Tech Computer Science & En
      ```bash
      python consistency_code.py
      ```
-
----
 
 ## 👥 Project Credits
 
