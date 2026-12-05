@@ -42,25 +42,33 @@ An end-to-end generative AI pipeline developed as a B.Tech Computer Science & En
 ├── train.sh                    # Shell script for launching training runs
 └── examples/                   # Reference portraits, masks, and sample outputs
 
-⚙️ Quick Setup & Usage
-Clone the repository
+## ⚙️ Quick Setup & Usage
 
-Bash
-git clone [https://github.com/Yash-530/AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION.git](https://github.com/Yash-530/AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION.git)
-cd AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION
-Install dependencies (CUDA-enabled GPU recommended)
+1. **Clone the repository**
 
-Bash
-pip install torch torchvision diffusers transformers insightface onnxruntime-gpu opencv-python pillow numpy pandas scikit-image torchmetrics matplotlib
-Run inference
+   ```bash
+   git clone [https://github.com/Yash-530/AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION.git](https://github.com/Yash-530/AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION.git)
+   cd AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION
+   ```
 
-Open Consistency_code.ipynb in Jupyter / Google Colab, or
+2. **Install dependencies** *(CUDA-enabled GPU recommended)*
 
-Run python consistency_code.py after setting your reference image and mask paths from examples/
+   ```bash
+   pip install torch torchvision diffusers transformers insightface onnxruntime-gpu opencv-python pillow numpy pandas scikit-image torchmetrics matplotlib
+   ```
 
-👥 Project Credits
-Author: Chintada Yashwanth (@Yash-530) — Batch 6A, Department of CSE, MVGR College of Engineering (Autonomous), Vizianagaram (2024–2025)
+3. **Run inference**
+   - Open `Consistency_code.ipynb` in Jupyter Notebook or Google Colab, **or**
+   - Configure your reference image and mask image paths in `consistency_code.py`, then run:
 
-Team Members: Botta Harshitha, Benhur Babu Limma, Chinni Hemanth Kumar
+     ```bash
+     python consistency_code.py
+     ```
 
-Supervisor: Mrs. K. Vindhya Rani, Assistant Professor, Dept. of CSE
+---
+
+## 👥 Project Credits
+
+- **Author:** Chintada Yashwanth (`@Yash-530`) — Batch 6A, Department of CSE, MVGR College of Engineering (Autonomous), Vizianagaram (2024–2025)
+- **Team Members:** Botta Harshitha, Benhur Babu Limma, Chinni Hemanth Kumar
+- **Supervisor:** Mrs. K. Vindhya Rani, Assistant Professor, Dept. of CSE
