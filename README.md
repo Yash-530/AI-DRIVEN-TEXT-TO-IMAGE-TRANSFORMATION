@@ -41,3 +41,26 @@ An end-to-end generative AI pipeline developed as a B.Tech Computer Science & En
 ├── train_storymaker.py         # Training script for StoryMaker adapter weights
 ├── train.sh                    # Shell script for launching training runs
 └── examples/                   # Reference portraits, masks, and sample outputs
+
+⚙️ Quick Setup & Usage
+Clone the repository
+
+Bash
+git clone [https://github.com/Yash-530/AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION.git](https://github.com/Yash-530/AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION.git)
+cd AI-DRIVEN-TEXT-TO-IMAGE-TRANSFORMATION
+Install dependencies (CUDA-enabled GPU recommended)
+
+Bash
+pip install torch torchvision diffusers transformers insightface onnxruntime-gpu opencv-python pillow numpy pandas scikit-image torchmetrics matplotlib
+Run inference
+
+Open Consistency_code.ipynb in Jupyter / Google Colab, or
+
+Run python consistency_code.py after setting your reference image and mask paths from examples/
+
+👥 Project Credits
+Author: Chintada Yashwanth (@Yash-530) — Batch 6A, Department of CSE, MVGR College of Engineering (Autonomous), Vizianagaram (2024–2025)
+
+Team Members: Botta Harshitha, Benhur Babu Limma, Chinni Hemanth Kumar
+
+Supervisor: Mrs. K. Vindhya Rani, Assistant Professor, Dept. of CSE
