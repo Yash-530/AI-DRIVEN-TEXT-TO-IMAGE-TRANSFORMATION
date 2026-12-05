@@ -42,6 +42,12 @@ An end-to-end generative AI pipeline developed as a B.Tech Computer Science & En
 ├── train.sh                    # Shell script for launching training runs
 └── examples/                   # Reference portraits, masks, and sample outputs
 
+---
+
+---
+
+---
+
 ## ⚙️ Quick Setup & Usage
 
 1. **Clone the repository**
